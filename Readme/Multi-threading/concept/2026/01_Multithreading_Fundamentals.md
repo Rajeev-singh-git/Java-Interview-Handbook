@@ -1060,30 +1060,28 @@ This distinction becomes extremely important when moving from Java concurrency t
 Java concurrency starts with an assumption:
 
 ```java
-ONE PROCESS / JVM
-        │
-┌───────┼───────┐
-↓       ↓       ↓
-```
+Java Concurrency
 
-Thread 1 Thread 2 Thread 3
-│                    │                   │
-└───────┼───────┘
-                      ↓
-           Shared Memory
+       ONE PROCESS / JVM
+              │
+      ┌───────┼───────┐
+      ▼       ▼       ▼
+   Thread 1 Thread 2 Thread 3
+      │       │       │
+      └───────┼───────┘
+              ▼
+        Shared Memory
 
-Distributed Systems removes that shared-memory assumption.
 
-Instead:
+Distributed Systems
 
-```java
-MACHINE A                    MACHINE B
-┌──────────────┐             ┌──────────────┐
-│   Process    │             │   Process    │
-│   Thread(s)  │             │   Thread(s)  │
-└──────────────┘             └──────────────┘
-       │                            │
-       └────────── Network ─────────┘
+      MACHINE A                  MACHINE B
+   ┌──────────────┐           ┌──────────────┐
+   │   Process    │           │   Process    │
+   │   Thread(s)  │           │   Thread(s)  │
+   └──────────────┘           └──────────────┘
+          │                          │
+          └────────── Network ───────┘
 ```
 
 Now coordination happens through mechanisms such as:
@@ -1212,7 +1210,6 @@ Application correctness should not depend on which thread the scheduler chooses 
 All the fundamentals fit together:
 
 ```java
-```
 Operating System
        │
        ▼
@@ -1227,37 +1224,37 @@ Operating System
   Shared Memory
        │
        ▼
-  Concurrent Work
+ Concurrent Work
        │
-       ├───────────────────────┐
-       ▼                       ▼
-   Single Core            Multiple Cores
-       │                       │
-       ▼                       ▼
-Context Switching          Parallel
-  / Interleaving           Execution
-       │                       │
-       └───────────┬───────────┘
-                   ▼
-          Shared Mutable State
-                   │
-                   ▼
-       Potential Concurrency
-             Problems
-                   │
-          ┌────────┼────────┐
-          ▼        ▼        ▼
-      Atomicity Visibility Ordering
-          │        │        │
-          └────────┼────────┘
-                   ▼
-          Java Memory Model
-                   │
-                   ▼
-            Synchronization
-                   │
-                   ▼
-             Coordination
+   ┌───┴───────────┐
+   ▼               ▼
+Single Core     Multiple Cores
+   │               │
+   ▼               ▼
+Interleaving    Parallel
+/Scheduling     Execution
+   │               │
+   └───────┬───────┘
+           ▼
+  Shared Mutable State
+           │
+           ▼
+ Potential Concurrency
+       Problems
+           │
+      ┌────┼────┐
+      ▼    ▼    ▼
+ Atomicity Visibility Ordering
+      │    │    │
+      └────┼────┘
+           ▼
+   Java Memory Model
+           │
+           ▼
+    Synchronization
+           │
+           ▼
+      Coordination
 ```
 
 ---
@@ -1292,15 +1289,15 @@ This separation keeps the learning progression clean:
 
 ```java
 Fundamentals
-     ↓
+ ↓
 Thread Mechanics
-     ↓
+ ↓
 Shared State & Thread Safety
-     ↓
+ ↓
 Java Memory Model
-     ↓
+ ↓
 Synchronization
-     ↓
+ ↓
 Advanced Concurrency
 ```
 
