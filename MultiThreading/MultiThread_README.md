@@ -40,9 +40,9 @@ Regardless of the method (process-based or thread-based), the core objective of 
 # The ways to define instantiate and start a new Thread
 
 1. By extending Thread class.
-   [Code](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/MultiThreading/src/MyThread.java)
+   [Code](src/MyThread.java)
 2. By implementing Runnable interface.
-    [Code](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/MultiThreading/src/MyRunnable.java)
+    [Code](src/MyRunnable.java)
 
 ## Defining a Thread by extending thread class.
 
@@ -1342,7 +1342,7 @@ It can also be used to define thread scopes similar to servlet scopes (page, req
 
 ![m5](https://github.com/Rajeev-singh-git/Java_Interview_Question/assets/87664048/5dc02580-479d-4b7a-ac41-514d675cd475)
 
-[All Codes](https://github.com/Rajeev-singh-git/Java_Interview_Question/tree/main/MultiThreading/src)
+[All Codes](src)
 
 # Questions
 

@@ -2,9 +2,9 @@
 
 ## Table of Contents
 
-1. [String – Introduction & Core Concepts](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/String/Concept/01_String_Intro_Immutability.md)
-2. [String Memory Model – Heap, SCP & Interning](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/String/Concept/02_String_Memory_Model.md)
-3. [String Mutability, Performance & Builders – StringBuffer vs StringBuilder](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/String/Concept/03_String_Constructors_Builders.md)
+1. [String – Introduction & Core Concepts](../../String/Concept/01_String_Intro_Immutability.md)
+2. [String Memory Model – Heap, SCP & Interning](../../String/Concept/02_String_Memory_Model.md)
+3. [String Mutability, Performance & Builders – StringBuffer vs StringBuilder](../../String/Concept/03_String_Constructors_Builders.md)
 
 ---
 
@@ -501,7 +501,7 @@ System.out.println(counter.get());
 
 ![m5](https://private-user-images.githubusercontent.com/87664048/329271309-5dc02580-479d-4b7a-ac41-514d675cd475.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NTQ3NDgwNjUsIm5iZiI6MTc1NDc0Nzc2NSwicGF0aCI6Ii84NzY2NDA0OC8zMjkyNzEzMDktNWRjMDI1ODAtNDc5ZC00YjdhLWFjNDEtNTE0ZDY3NWNkNDc1LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTA4MDklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwODA5VDEzNTYwNVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPThkYjBhNTA4ZGJmY2RhYTAyM2E1Zjc3MTc0NzkwZDFkMThhZGFjMmI5MmMwYjI4NDNiZDhlM2QwY2NlYjJiZjkmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.-BbzxIuo6ZGPcCW7dYfkVrbC8pAqbkk2ekf4ZFB_rtk)
 
-[All Codes](https://github.com/Rajeev-singh-git/Java_Interview_Question/tree/main/MultiThreading/src)
+[All Codes](../../../MultiThreading/src)
 
 ---
 

@@ -1,22 +1,22 @@
 # Example Programs using Predicate:
 
-[1. Check length of the String.](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Java%208/src/Code/Predicate/PredicateCheckLength.java)
+[1. Check length of the String.](PredicateCheckLength.java)
 
-[2. Check if list is Empty.](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Java%208/src/Code/Predicate/PredicateIsEmpty.java)
+[2. Check if list is Empty.](PredicateIsEmpty.java)
 
-[3. Check if Integer is greater.](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Java%208/src/Code/Predicate/PredicateIsGreater.java)
+[3. Check if Integer is greater.](PredicateIsGreater.java)
 
-[4. Code using Predicate Joining.](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Java%208/src/Code/Predicate/PredicateJoining.java)
+[4. Code using Predicate Joining.](PredicateJoining.java)
 
-[5. Check if name starts with K.](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Java%208/src/Code/Predicate/PredicateNameStartWithK.java)
+[5. Check if name starts with K.](PredicateNameStartWithK.java)
 
-[6. Remove null and Empty String.](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Java%208/src/Code/Predicate/PredicateRemoveNullEmptyStrings.java)
+[6. Remove null and Empty String.](PredicateRemoveNullEmptyStrings.java)
 
-[7. Authenticate User](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Java%208/src/Code/Predicate/PredicateUserAuthentication.java)
+[7. Authenticate User](PredicateUserAuthentication.java)
 
-[8. Check if allowed in Pub.](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Java%208/src/Code/Predicate/PredicateIsAllowedInPub.java)
+[8. Check if allowed in Pub.](PredicateIsAllowedInPub.java)
 
-[All Codes](https://github.com/Rajeev-singh-git/Java_Interview_Question/tree/main/Java%208/src/Code/Predicate)
+[All Codes]()
 
 # Questions
 

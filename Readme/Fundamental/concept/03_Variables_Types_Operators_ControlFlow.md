@@ -4,7 +4,7 @@
 
 1. [Variable Classification Overview](#-java-variable-types)
 2. [Primitive vs Reference Variables](#-division-1-based-on-the-type-of-value-they-store)
-3. [Scope-Based Variable Types](d#-division-2-based-on-scope-lifetime-and-position-of-declaration)
+3. [Scope-Based Variable Types](#-division-2-based-on-scope-lifetime-and-position-of-declaration)
 
     - [Instance Variables](#1-instance-variables)
     - [Static Variables](#2-static-variables)

@@ -484,7 +484,7 @@ EnumMap doesn’t contain any New Methods. We have to Use General Map Methods on
 
 ### **EnumSet Example:**
 
-[Code](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/ConcurrentCollections/src/Enum/EnumSetExample.java)
+[Code](src/Enum/EnumSetExample.java)
 
 ```java
 
@@ -511,7 +511,7 @@ public class EnumSetExample {
 
 ### **EnumMap Example:**
 
-[Code](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/ConcurrentCollections/src/Enum/EnumMapExample.java)
+[Code](src/Enum/EnumMapExample.java)
 
 ```java
 
@@ -595,4 +595,4 @@ public class EnumMapExample {
 - Utilize `Deque` when double-ended access is required.
 - Opt for `BlockingDeque` for thread-safe double-ended queues with blocking behavior.
 
-[All Code used](https://github.com/Rajeev-singh-git/Java_Interview_Question/tree/main/ConcurrentCollections/src)
+[All Code used](src)

@@ -25,7 +25,7 @@ Object[] toArray(); - Convert to array.
 Iterator iterator(); - Get iterator.
 ```
 
-[Code Example : Collection Framework](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/CollectionFrameworkExample.java)
+[Code Example : Collection Framework](../CollectionFrameworkExample.java)
 
 
 
@@ -57,7 +57,7 @@ Returns the index of the last occurrence of the specified element in the list, o
 Returns a ListIterator over the elements in the list, starting at the beginning.
 ```
 
-[Code Example :→ List Intercae](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/Collection_Interface/List/ListInterfaceExample.java)
+[Code Example :→ List Intercae](List/ListInterfaceExample.java)
 
 
 ## ArrayList
@@ -89,7 +89,7 @@ Returns a ListIterator over the elements in the list, starting at the beginning.
 
 ```
 
-[Code : ArrayList](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/Collection_Interface/List/ArrayList/ArrayListExample.java)
+[Code : ArrayList](List/ArrayList/ArrayListExample.java)
 
 
 
@@ -190,7 +190,7 @@ Creates an empty LinkedList object.
 To create an equivalent LinkedList object for the given collection. 
 ```
 
-[Code Example](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/Collection_Interface/List/LinkedList/LinkedListDemo.java)
+[Code Example](List/LinkedList/LinkedListDemo.java)
 
 
 ## Vector
@@ -254,7 +254,7 @@ created with double capacity. That is "newcapacity=currentcapacity*2".
 4. Vector v=new Vector(Collection c);
 ```
 
-[Code Example :→ Vector](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/Collection_Interface/List/Vector/VectorDemo.java)
+[Code Example :→ Vector](List/Vector/VectorDemo.java)
 
 
 
@@ -300,7 +300,7 @@ Returns true if the stack is empty; otherwise, returns false.
 Returns the 1-based position of the element o in the stack (topmost element is position 1), or -1 if the element is not found.
 ```
 
-[Code Example : Stack](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/Collection_Interface/List/Vector/StackDemo.java)
+[Code Example : Stack](List/Vector/StackDemo.java)
 
 
 # The 3 cursor of Java
@@ -323,7 +323,7 @@ public boolean hasMoreElements(); - Returns true if the enumeration contains mor
 public Object nextElement(); - Returns the next element in the enumeration.
 ```
 
-[Code Example :-> Enumeration](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/Collection_Interface/Cursor/src/EnumerationDemo.java)
+[Code Example :-> Enumeration](Cursor/src/EnumerationDemo.java)
 
 
 ### Limitation of Enumeration
@@ -352,7 +352,7 @@ public Object next(); - Returns the next element in the iteration.
 public void remove(); - Removes the last element returned by next() from the underlying collection (optional operation).
 ```
 
-[Code Example : Iterator](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/Collection_Interface/Cursor/src/IteratorDemo.java)
+[Code Example : Iterator](Cursor/src/IteratorDemo.java)
 
 
 
@@ -404,7 +404,7 @@ The **`ListIterator`** interface defines the following methods:
  - Inserts the specified newElement into the list at the current position.
 ```
 
-[Code Example :-> List Iterator](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/Collection_Interface/Cursor/src/ListIteratorDemo.java)
+[Code Example :-> List Iterator](Cursor/src/ListIteratorDemo.java)
 
 
 
@@ -600,7 +600,7 @@ Methods :→
 7. **`descendingSet()`**:
    - Returns a **`NavigableSet`** containing the elements of the original set in reverse order.
 
-[Code : NavigableSet Demo](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/Collection_Interface/Set/src/NavigableSetDemo.java)
+[Code : NavigableSet Demo](Set/src/NavigableSetDemo.java)
 
 ## TreeSet
 
@@ -628,7 +628,7 @@ Methods :→
 	 specified collection c.
 ```
 
-[Code Example -> TreeSet](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/Collection_Interface/Set/src/TreeSetDemo.java)
+[Code Example -> TreeSet](Set/src/TreeSetDemo.java)
 
  Exception in thread "main" java.lang.ClassCastException: java.lang.StringBuffer cannot be cast to java.lang.Comparable
 
@@ -716,7 +716,7 @@ public boolean equals(Object obj);
 - **Implementation of `compare()` Method**: When implementing the **`Comparator`** interface, developers need to provide implementation only for the **`compare()`** method.
 - **Optional Implementation of `equals()` Method**: Implementing the **`equals()`** method is optional since it is already inherited from the **`Object`** class.
 
-[Code Example :→ Program to insert integer objects into the TreeSet where the Sorting order is Descending order](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/Collection_Interface/Comparable_Interface/src/TreeSetDescendingOrder.java)
+[Code Example :→ Program to insert integer objects into the TreeSet where the Sorting order is Descending order](Comparable_Interface/src/TreeSetDescendingOrder.java)
 
 
 - In code, at line "1" if we are not passing Comparator object then JVM will always calls compareTo() method which is meant for default natural sorting order(ascending order)hence in this case the output is [0, 5, 10, 15, 20].
@@ -724,12 +724,12 @@ public boolean equals(Object obj);
 
 ![l3](https://github.com/Rajeev-singh-git/Java_Interview_Question/assets/87664048/ebe68bc7-bc36-43df-a0a3-646a92dba173)
 
-[Code Example : Program to insert String Objects into the TreeSet where the sorting order is reverse of alphabetical order](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/Collection_Interface/Comparable_Interface/src/TreeSetStringReverseSorting.java)
+[Code Example : Program to insert String Objects into the TreeSet where the sorting order is reverse of alphabetical order](Comparable_Interface/src/TreeSetStringReverseSorting.java)
 
 
  
 
-[Code Example : Program to insert StringBuffer Objects into the TreeSet where the sorting order is alphabetical order](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/Collection_Interface/Comparable_Interface/src/StringBufferTreeSetExample.java)
+[Code Example : Program to insert StringBuffer Objects into the TreeSet where the sorting order is alphabetical order](Comparable_Interface/src/StringBufferTreeSetExample.java)
 
 
 1. **Customized Sorting with Comparator**:
@@ -744,7 +744,7 @@ public boolean equals(Object obj);
 
 
 [Code : Program to insert String and StringBuffer objects into the TreeSet
-where the sorting order is increasing length order. If 2 objects having the same length then consider they alphabetical order.](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/Collection_Interface/Comparable_Interface/src/CompareStringStringBuffer.java)
+where the sorting order is increasing length order. If 2 objects having the same length then consider they alphabetical order.](Comparable_Interface/src/CompareStringStringBuffer.java)
 
 
 
@@ -755,7 +755,7 @@ If you rely on the default natural sorting order, objects must be homogeneous (o
 - Implement **`Comparable`** in custom classes to provide a default natural sorting order.
 - Users can use **`Comparator`** to define alternative sorting orders based on specific criteria.
 
-[Code Example](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/Collection_Interface/Comparable_Interface/src/Employee.java)
+[Code Example](Comparable_Interface/src/Employee.java)
 
 
 ### Comparable vs Comparator

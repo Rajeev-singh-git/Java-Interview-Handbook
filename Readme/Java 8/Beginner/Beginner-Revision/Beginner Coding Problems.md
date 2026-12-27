@@ -200,6 +200,6 @@ Use Java 8 features wherever applicable.
 
 ⬅️ **[Previous: Date & Time API](../06.%20Date%20%26%20Time%20API.md)**
 
-🏠 **[Home: Java 8 Interview Handbook](../../../Java%208%20Interview%20Handbook.md)**
+🏠 **[Home: Java 8 Interview Handbook](../../Java%208%20Interview%20Handbook.md)**
 
 ➡️ **[Next: Beginner Interview Questions](./Beginner%20Interview%20Questions.md)**

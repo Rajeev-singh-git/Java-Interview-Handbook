@@ -19,7 +19,7 @@
 3. [Method Signature in Java](#-method-signature-in-java)
    - [Overloading Rules](#-valid-overloading-example)
      
-4. [Interview Questions](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/Oops/interview/Class%20Relationship%20Interview%20Question.md)
+4. [Interview Questions](../interview/Class%20Relationship%20Interview%20Question.md)
 ---
 
 
@@ -86,7 +86,7 @@ a.bark();     // ❌ not allowed — reference type rules
 Dog d = new Animal();  // ❌ Compile-time error
 ```
 
-[Inheritance Example](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/JavaCore/src/OopsConcept/InheritanceExample.java)
+[Inheritance Example](../../../JavaCore/src/OopsConcept/InheritanceExample.java)
 
 ---
 
@@ -287,7 +287,7 @@ class Car {
 
 Without an existing car, the engine cannot exist. The **`Car`** manages the creation and destruction of the **`Engine`**, and the lifecycle of the **`Engine`** is tightly bound to the lifecycle of the **`Car`**. This is a clear example of a strong association through composition.
 
-[👉 Code Example](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/JavaCore/src/OopsConcept/Composition.java)
+[👉 Code Example](../../../JavaCore/src/OopsConcept/Composition.java)
 
 ---
 
@@ -348,7 +348,7 @@ class Teacher {
 
 - `Department` can be shared by multiple `Teacher` instances.
 
-[Code Example](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/JavaCore/src/OopsConcept/Aggregation.java)
+[Code Example](../../../JavaCore/src/OopsConcept/Aggregation.java)
 
 ---
 
@@ -453,4 +453,4 @@ class Test {
 
 ---
 
-[Interview Questions](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/Oops/interview/Class%20Relationship%20Interview%20Question.md)
+[Interview Questions](../interview/Class%20Relationship%20Interview%20Question.md)

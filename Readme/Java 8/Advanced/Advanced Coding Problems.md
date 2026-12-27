@@ -257,6 +257,6 @@ Discuss:
 
 ⬅️ **[Previous: Java 8 Best Practices & Performance](../Advanced/10.%20Java%208%20Best%20Practices%20%26%20Performance.md)**
 
-🏠 **[Home: Java 8 Interview Handbook](../../Java%208%20Interview%20Handbook.md)**
+🏠 **[Home: Java 8 Interview Handbook](../Java%208%20Interview%20Handbook.md)**
 
 ➡️ **[Next: Advanced Interview Questions](./Advanced%20Interview%20Questions.md)**

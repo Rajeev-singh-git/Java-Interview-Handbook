@@ -158,6 +158,6 @@ Explain where and why you would use:
 
 ⬅️ **[Previous: Beginner Coding Problems](./Beginner%20Coding%20Problems.md)**
 
-🏠 **[Home: Java 8 Interview Handbook](../../../Java%208%20Interview%20Handbook.md)**
+🏠 **[Home: Java 8 Interview Handbook](../../Java%208%20Interview%20Handbook.md)**
 
-➡️ **[Next: Stream API Handbook](../../Intermediate/07.%20🌊%20Stream%20API/07.%20🌊%20Stream%20API%20Handbook.md)**
+➡️ **[Next: Stream API Handbook](../../Intermediate/07.%20Stream%20API%20Handbook.md)**

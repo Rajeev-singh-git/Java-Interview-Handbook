@@ -122,7 +122,7 @@ System.out.println(c.add(2.5, 3.5));   //  Output: 6.0
 
 - **Compile-time polymorphism** — Java determines which method to call based on argument types at compile time.
 
-[Code Example](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/JavaCore/src/OopsConcept/OverloadingExample.java)
+[Code Example](../../../JavaCore/src/OopsConcept/OverloadingExample.java)
 
 ---
 
@@ -375,7 +375,7 @@ However, when using a **parent reference to hold a child object**:
 
 - ❌ You **cannot access private methods** of the parent using the parent reference — because private methods are not visible outside their own class and are **not inherited**.
 
-[Code Example](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/JavaCore/src/OopsConcept/OverridingExample.java)
+[Code Example](../../../JavaCore/src/OopsConcept/OverridingExample.java)
 
 ---
 
@@ -788,11 +788,11 @@ class Child extends Parent {
 
 ---
 
-[Code Example 1](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/JavaCore/src/OopsConcept/MethodHiding.java)
+[Code Example 1](../../../JavaCore/src/OopsConcept/MethodHiding.java)
 
-[Code Example 2](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/JavaCore/src/OopsConcept/Interf.java)
+[Code Example 2](../../../JavaCore/src/OopsConcept/Interf.java)
 
-[Code Example 3](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/JavaCore/src/OopsConcept/OverridingVarAgMethod.java) 
+[Code Example 3](../../../JavaCore/src/OopsConcept/OverridingVarAgMethod.java) 
 
 ---
 

@@ -20,7 +20,7 @@ In Java, HashMap is a part of Java’s collection since Java 1.2. This class is
 10. It is best suited for search operations.
 11. It implements Serializable and Cloneable interfaces but does not support random access.
 
-[Code Example](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/Map/HashMapDemo.java)
+[Code Example](HashMapDemo.java)
     
 ![HashMapinJava](https://github.com/Rajeev-singh-git/Java_Interview_Question/assets/87664048/b9bbffac-7132-4d45-9504-5964b1247f4f)
 

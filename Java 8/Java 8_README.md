@@ -392,7 +392,7 @@ class ThreadDemo {
 
 ```
 
-[All Codes](https://github.com/Rajeev-singh-git/Java_Interview_Question/tree/main/Java%208/src/Code/Functional)
+[All Codes](src/Code)
 
 ## Anonymous inner classes Vs Lambda Expressions:
 
@@ -772,7 +772,7 @@ class Test {
 }
 
 ```
-[Predicate In-Detail](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Java%208/src/Code/Predicate/Predicates_README.md)
+[Predicate In-Detail](src/Code/Predicate/Predicates_README.md)
 
 # Functions
 
@@ -816,19 +816,19 @@ f1.compose(f2): First, function f2 will be applied, and then for the result, fun
 
 #### Code Example
 
-[Calculate Grade of Student Using Function.](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Java%208/src/Code/Function/calculateGradeFunction.java)
+[Calculate Grade of Student Using Function.](src/Code/Function/calculateGradeFunction.java)
 
-[Calculate Length using Function.](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Java%208/src/Code/Function/CalculateLengthFunction.java)
+[Calculate Length using Function.](src/Code/Function/CalculateLengthFunction.java)
 
-[Count Space using Function.](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Java%208/src/Code/Function/countSpacesFunction.java)
+[Count Space using Function.](src/Code/Function/countSpacesFunction.java)
 
-[Remove Space in String using Function.](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Java%208/src/Code/Function/RemoveSpaceFunction.java)
+[Remove Space in String using Function.](src/Code/Function/RemoveSpaceFunction.java)
 
-[Function Chaining Demo 1.](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Java%208/src/Code/Function/FunctionChaining.java)
+[Function Chaining Demo 1.](src/Code/Function/FunctionChaining.java)
 
-[Function Chaining Demo 2.](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Java%208/src/Code/Function/FunctionChainingDemo2.java)
+[Function Chaining Demo 2.](src/Code/Function/FunctionChainingDemo2.java)
 
-[All Function Codes](https://github.com/Rajeev-singh-git/Java_Interview_Question/tree/main/Java%208/src/Code/Function)
+[All Function Codes](src/Code/Function)
 
 
 ## Difference between predicate and Function
@@ -1357,7 +1357,7 @@ public class LeapYear {
 
 ```
 
-[All Code](https://github.com/Rajeev-singh-git/Java_Interview_Question/tree/main/Java%208/src/Code/Basic)
+[All Code](src/Code)
 
 
 # Consumer
@@ -1394,9 +1394,9 @@ Hello
 DURGASOFT
 ```
 
-[Demo Program]([Java_Interview_Question/Java 8/src/Code/Consumer/ConsumerDemo1.java at main · Rajeev-singh-git/Java_Interview_Question (github.com)](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Java%208/src/Code/Consumer/ConsumerDemo1.java))
+[Demo Program](src/Code/Consumer/ConsumerDemo1.java)
 
-[Display Movie Info]([Java_Interview_Question/Java 8/src/Code/Consumer/ConsumerDisplayMovieInfo.java at main · Rajeev-singh-git/Java_Interview_Question (github.com)](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Java%208/src/Code/Consumer/ConsumerDisplayMovieInfo.java))
+[Display Movie Info](src/Code/Consumer/ConsumerDisplayMovieInfo.java)
 
 ## Consumer Chaining
 
@@ -1404,7 +1404,7 @@ Just like Predicate Chaining and Function Chaining, Consumer Chaining is also po
 
 c1.andThen(c2).andThen(c3).accept(s);
 
-[Consumer Chaining Demo Program]([Java_Interview_Question/Java 8/src/Code/Consumer/ConsumerChainingDemo.java at main · Rajeev-singh-git/Java_Interview_Question (github.com)](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Java%208/src/Code/Consumer/ConsumerChainingDemo.java))
+[Consumer Chaining Demo Program](src/Code/Consumer/ConsumerChainingDemo.java)
 
 # Supplier
 
@@ -1422,11 +1422,11 @@ interface Supplier<R> {
 
 The Supplier Functional Interface does not contain any default or static methods.
 
-[Program to Generate Random Number]([Java_Interview_Question/Java 8/src/Code/Supplier/SupplierGenerateRandomName.java at main · Rajeev-singh-git/Java_Interview_Question (github.com)](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Java%208/src/Code/Supplier/SupplierGenerateRandomName.java))
+[Program to Generate Random Number](src/Code/Supplier/SupplierGenerateRandomName.java)
 
-[Program to Generate Random Password]([Java_Interview_Question/Java 8/src/Code/Supplier/SupplierRandomPassword.java at main · Rajeev-singh-git/Java_Interview_Question (github.com)](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Java%208/src/Code/Supplier/SupplierRandomPassword.java))
+[Program to Generate Random Password](src/Code/Supplier/SupplierRandomPassword.java)
 
-[Program to Generate System Date]([Java_Interview_Question/Java 8/src/Code/Supplier/SupplierSystemDate.java at main · Rajeev-singh-git/Java_Interview_Question (github.com)](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Java%208/src/Code/Supplier/SupplierSystemDate.java))
+[Program to Generate System Date](src/Code/Supplier/SupplierSystemDate.java)
 
 # Comparison table for Predicate, Function, Consumer, and Supplier:
 

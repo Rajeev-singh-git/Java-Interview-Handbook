@@ -104,8 +104,8 @@ Though they appear similar, they are conceptually different:
 
 Java offers two primary ways to define and start a new thread:
 
-1. Extending the `Thread` class [Code](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/MultiThreading/src/MyThread.java)
-2. Implementing Runnable interface. [Code](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/MultiThreading/src/MyRunnable.java)
+1. Extending the `Thread` class [Code](../../../MultiThreading/src/MyThread.java)
+2. Implementing Runnable interface. [Code](../../../MultiThreading/src/MyRunnable.java)
 
 ---
 
@@ -294,7 +294,7 @@ t.start(); // Results in Runtime Exception: IllegalThreadStateException
 
 # 🔄 Thread Lifecycle
 
-[](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/MultiThreading/MultiThread_README.md#life-cycle-of-the-thread)
+[](../../../MultiThreading/MultiThread_README.md#life-cycle-of-the-thread)
 
 [![m1](https://private-user-images.githubusercontent.com/87664048/328011601-6fae331c-7bc8-410d-ab52-64af75dda128.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NTM1MzY3MTAsIm5iZiI6MTc1MzUzNjQxMCwicGF0aCI6Ii84NzY2NDA0OC8zMjgwMTE2MDEtNmZhZTMzMWMtN2JjOC00MTBkLWFiNTItNjRhZjc1ZGRhMTI4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTA3MjYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwNzI2VDEzMjY1MFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTI2NWIzMjI3ZGQyODAwMDNiZDk2Y2QwMjY1MjA5ZmIyYzg3Mzk1MDQwYzUwYmIzNTdkNmFlZWRkZTc3NDMxNTUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.2FcjjwD02vCAudhvlbvknIj7vV4orwFqZWyusJ0TjE4)](https://private-user-images.githubusercontent.com/87664048/328011601-6fae331c-7bc8-410d-ab52-64af75dda128.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NTM1MzY3MTAsIm5iZiI6MTc1MzUzNjQxMCwicGF0aCI6Ii84NzY2NDA0OC8zMjgwMTE2MDEtNmZhZTMzMWMtN2JjOC00MTBkLWFiNTItNjRhZjc1ZGRhMTI4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTA3MjYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwNzI2VDEzMjY1MFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTI2NWIzMjI3ZGQyODAwMDNiZDk2Y2QwMjY1MjA5ZmIyYzg3Mzk1MDQwYzUwYmIzNTdkNmFlZWRkZTc3NDMxNTUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.2FcjjwD02vCAudhvlbvknIj7vV4orwFqZWyusJ0TjE4)
 

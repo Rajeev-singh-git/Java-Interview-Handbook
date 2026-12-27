@@ -160,12 +160,12 @@ In collection framework the following are legacy characters.
 
 # In-Detail
 
-[Collection Interface](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/Collection_Interface/Collection-Interface-README.md)
+[Collection Interface](src/Collection_Interface/Collection-Interface-README.md)
 
 ![c5](https://github.com/Rajeev-singh-git/Java_Interview_Question/assets/87664048/b6d65cab-7c75-48b1-9232-c093f8b9fea2)
 
 
-[Map Interface](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/Map/Map_README.md)
+[Map Interface](src/Map/Map_README.md)
 
 ![c6](https://github.com/Rajeev-singh-git/Java_Interview_Question/assets/87664048/2feddfb1-71d6-490e-bbf8-967029dbe129)
 
@@ -187,11 +187,11 @@ Collections class defines the following methods to sort elements of a List.
 
 - To sort the elements of list according to customized sorting order.
 
-[Code : Sort the element of list according to natural sorting order](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/CollectionDemo.java)
+[Code : Sort the element of list according to natural sorting order](src/CollectionDemo.java)
 
 
 
-[Code : Sort the element of list according to customized sorting order](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/CollectionsDemo2.java)
+[Code : Sort the element of list according to customized sorting order](src/CollectionsDemo2.java)
 
 
 
@@ -207,7 +207,7 @@ Collections class defines the following methods to search the elements of a List
 
 - If the List is sorted according to Comparator then we have to use this method.
 
-[Code : Search Element of a List using BS for natural Sorting](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/CollectionsSearchDemo.java)
+[Code : Search Element of a List using BS for natural Sorting](src/CollectionsSearchDemo.java)
 
 ```java
 import java.util.ArrayList;
@@ -236,7 +236,7 @@ public class CollectionsSearchDemo {
 ![c1](https://github.com/Rajeev-singh-git/Java_Interview_Question/assets/87664048/0a77e733-6627-48a5-8741-841b7815e00c)
 
 
-[Code : Search Element of a List using BS for customized sorting](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/CollectionSearchDemo2.java)
+[Code : Search Element of a List using BS for customized sorting](src/CollectionSearchDemo2.java)
 
 ```java
 import java.util.ArrayList;

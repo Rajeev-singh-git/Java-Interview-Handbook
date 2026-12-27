@@ -43,7 +43,7 @@ System.out.println(map); // {100=ashok}
 
 **Note**: The **`Map`** interface provides powerful methods for manipulating key-value data, enabling efficient storage, retrieval, and modification of mappings. Implementations of **`Map`** include **`HashMap`**, **`TreeMap`**, **`LinkedHashMap`**, and others, each with specific characteristics suitable for different use cases.
 
-[Example Code : →](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/Map/MapMethodDemo.java)
+[Example Code : →](MapMethodDemo.java)
 
 
 
@@ -106,7 +106,7 @@ Key: two, Value: 2
 
 To obtain a synchronized version of a **`HashMap`** object, you can use the **`synchronizedMap`** method provided by the **`Collections`** class. This method wraps your existing **`HashMap`** instance with a synchronized wrapper, ensuring thread safety when multiple threads access the map concurrently.
 
-[Code : → Synchronized version of HashMap](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/Map/SynchronizedHashMapExample.java)
+[Code : → Synchronized version of HashMap](SynchronizedHashMapExample.java)
 
 
 
@@ -140,7 +140,7 @@ It is exactly same as HashMap except the following differences :
 
 Note: In general we can use LinkedHashSet and LinkedHashMap for implementing cache applications.
 
-[Code Example](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/Map/LinkedHashMapDemo.java)
+[Code Example](LinkedHashMapDemo.java)
 
 
 ## IdentityHashMap
@@ -150,7 +150,7 @@ It is exactly same as HashMap except the following differences:
 - In **`HashMap`**, duplicate keys are identified using the **`.equals()`** method, which compares keys based on content.
 - In **`IdentityHashMap`**, duplicate keys are identified using **`==`** (double equal operator), which compares keys based on reference.
 
-[Code Example](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/Map/IdentityHashMapDemo.java)
+[Code Example](IdentityHashMapDemo.java)
 
 
 
@@ -209,10 +209,10 @@ class Temp
 3.  **`TreeMap t = TreeMap(SortedMap m)`**: Creates a **`TreeMap`** with the same mappings as the specified **`SortedMap`**, sorted according to the natural ordering of its keys.
 4.  **`TreeMap t= new TreeMap(Map m)`**: Creates a **`TreeMap`** with the same mappings as the specified **`Map`**, sorted according to the natural ordering of its keys.
 
-[Code : TreeMap using Natural Sorting Order](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/Map/TreeMapExample.java)
+[Code : TreeMap using Natural Sorting Order](TreeMapExample.java)
 
 
-[Code : TreeMap using Customized Sorting Order](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/Map/TreeMapComparatorExample.java)
+[Code : TreeMap using Customized Sorting Order](TreeMapComparatorExample.java)
 
 ## HashTable
 
@@ -398,4 +398,4 @@ The **`NavigableMap`** interface  extends the **`SortedMap`** interface and prov
    - Returns a **`NavigableMap`** containing the entries of the original map in reverse order.
 
 
-[Code Example](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Collections/src/Map/NavigableMapDemo.java)
+[Code Example](NavigableMapDemo.java)

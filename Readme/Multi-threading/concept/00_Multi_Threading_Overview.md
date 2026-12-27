@@ -6,40 +6,43 @@ A concept-first Java Multithreading & Concurrency handbook focused on **strong J
 
 ## Table of Contents
 
+> 🚧 = chapter file exists but is not written yet.
+
 ### 🧠 Fundamentals & Thread Mechanics
 
 1. [🧵 Multithreading Fundamentals](./2026/01_Multithreading_Fundamentals.md)
-2. [🧵 Threads: Creation, Lifecycle & Control](./2026/02_Thread_Creation_Lifecycle_and_Control.md)
+2. [🧵 Thread Creation & Execution](./2026/02_Thread_Creation_and_Execution.md)
+3. [🧵 Thread Lifecycle & Control](./2026/03_Thread_Lifecycle_and_Control.md) 🚧
 
 ### 🔄 Shared State & Memory
 
-3. [🔄 Shared State, Race Conditions & Thread Safety](./2026/03_Shared_State_Race_Conditions_and_Thread_Safety.md)
-4. [🧠 Java Memory Model](./2026/04_Java_Memory_Model.md)
+4. [🔄 Shared State, Race Conditions & Thread Safety](./2026/04_Shared_State_Race_Conditions_and_Thread_Safety.md) 🚧
+5. [🧠 Atomicity & Java Memory Model](./2026/05_Atomicity_and_Java_Memory_Model.md) 🚧
 
 ### 🔐 Synchronization & Coordination
 
-5. [🔒 Synchronization & Locks](./2026/05_Synchronization_and_Locks.md)
-6. [📡 Inter-Thread Communication](./2026/06_Inter_Thread_Communication.md)
-7. [⚠️ Concurrency Problems](./2026/07_Concurrency_Problems.md)
+6. [🔒 Synchronization & Locks](./2026/06_Synchronization_and_Locks.md) 🚧
+7. [📡 Inter-Thread Communication](./2026/07_Inter_Thread_Communication.md) 🚧
+8. [⚠️ Concurrency Problems](./2026/08_Concurrency_Problems.md) 🚧
 
 ### ⚙️ Java Concurrency Infrastructure
 
-8. [🧰 Java Concurrency Utilities](./2026/08_Java_Concurrency_Utilities.md)
-9. [⚙️ Executor Framework & Thread Pools](./2026/09_Executor_Framework_and_Thread_Pools.md)
-10. [🔗 Asynchronous Programming](./2026/10_Asynchronous_Programming.md)
+9. [🧰 Java Concurrency Utilities](./2026/09_Java_Concurrency_Utilities.md) 🚧
+10. [⚙️ Executor Framework & Thread Pools](./2026/10_Executor_Framework_and_Thread_Pools.md) 🚧
+11. [🔗 Asynchronous Programming](./2026/11_Asynchronous_Programming.md) 🚧
 
 ### 🚀 Modern Java Concurrency
 
-11. [🧵 Thread Context & Context Propagation](./2026/11_Thread_Context_and_Context_Propagation.md)
-12. [🚀 Modern Java Concurrency](./2026/12_Modern_Java_Concurrency.md)
+12. [🧵 Thread Context & Context Propagation](./2026/12_Thread_Context_and_Context_Propagation.md) 🚧
+13. [🚀 Modern Java Concurrency](./2026/13_Modern_Java_Concurrency.md) 🚧
 
 ### 📜 Historical APIs
 
-13. [📜 Legacy & Historical APIs](./2026/13_Legacy_and_Historical_APIs.md)
+14. [📜 Legacy & Historical APIs](./2026/14_Legacy_and_Historical_APIs.md) 🚧
 
 ### 🎯 Interview Preparation
 
-14. [💬 Interview Questions](./2026/14_Interview_Questions.md)
+15. [💬 Interview Questions](./2026/15_Interview_Questions.md) 🚧
 
 ---
 
@@ -83,13 +86,13 @@ The following notes are preserved for reference and are **not part of the curren
 
 ### Previous `Readme/Multi-threading/concept` Notes
 
-1. [📘 Introduction to Java Multithreading](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/Multi-threading/concept/01_Multi_Threading.md)
-2. [📘 Synchronization](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/Multi-threading/concept/02_Synchronization.md)
-3. [📡 Thread Communication](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/Multi-threading/concept/03_Thread_Communication.md)
-4. [⚙️ ThreadGroup and Concurrency Utilities](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/Multi-threading/concept/04_Thread_Group_and_Concurrency.md)
-5. [💬 Interview Questions](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/Multi-threading/concept/05_Questions.md)
+1. [📘 Introduction to Java Multithreading](01_Multi_Threading.md)
+2. [📘 Synchronization](02_Synchronization.md)
+3. [📡 Thread Communication](03_Thread_Communication.md)
+4. [⚙️ ThreadGroup and Concurrency Utilities](04_Thread_Group_and_Concurrency.md)
+5. [💬 Interview Questions](05_Questions.md)
 
 ### Previous `MultiThreading` Notes
 
-6. [📘 Multithreading](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/MultiThreading/MultiThread_README.md)
-7. [📘 Multithreading Enhancements](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/MultiThreading/MultiThreading_Enhancements_README.md)
+6. [📘 Multithreading](../../../MultiThreading/MultiThread_README.md)
+7. [📘 Multithreading Enhancements](../../../MultiThreading/MultiThreading_Enhancements_README.md)

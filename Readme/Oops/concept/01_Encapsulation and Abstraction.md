@@ -7,11 +7,11 @@
   - [Interface](#-interface-key-features-jdk-timeline)
   - [Abstract Class vs Interface](#-abstract-class-vs-interface-in-java)
   - [When to use what](#-when-to-use-interface-or-abstract-class)
-  - [Interface Interview Questions](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/Oops/interview/Abstraction%20Interview%20Question.md)
+  - [Interface Interview Questions](../interview/Abstraction%20Interview%20Question.md)
 
 - [Encapsulation](#-encapsulation)
   - [Tightly Encapsulated Class](#-tightly-encapsulated-class-in-java)
-  - [Encapsulation Interview Questions](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/Oops/interview/Encapsulation%20Interview%20Question.md)
+  - [Encapsulation Interview Questions](../interview/Encapsulation%20Interview%20Question.md)
 
 ---
 
@@ -114,7 +114,7 @@ class Circle extends Shape {
 
 ---
 
-[Abstract class code example](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/Oops/code/Abstract_Class_Code_Example_README.md)
+[Abstract class code example](../code/Abstract_Class_Code_Example_README.md)
 
 ---
 
@@ -182,7 +182,7 @@ interface Calculator {
 - **Sealed Interfaces & Pattern Matching**  
   Work seamlessly with **exhaustive switch expressions**, enabling safer and cleaner branching logic.**
 
-[Interface Code Examples](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/Oops/code/Interface_Code_Example_README.md)
+[Interface Code Examples](../code/Interface_Code_Example_README.md)
 
 ---
 
@@ -217,7 +217,7 @@ interface Calculator {
 
 ---
 
-[Abstraction Interview Questions](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/Oops/interview/Abstraction%20Interview%20Question.md)
+[Abstraction Interview Questions](../interview/Abstraction%20Interview%20Question.md)
 
 ---
 
@@ -248,7 +248,7 @@ When a class follows the principles of data hiding and abstraction, it is called
 1. **`Private Fields:`** Fields are usually marked `private` to prevent external access.
 2. **Public Method**  **(Getters and Setters)** :  Getters/setters allow safe access or updates to private fields.
 
-[Code Example](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/JavaCore/src/OopsConcept/Encapsulation.java)
+[Code Example](../../../JavaCore/src/OopsConcept/Encapsulation.java)
 
 ---
 
@@ -328,7 +328,7 @@ Even though `y` and `z` are private, the inherited `x` breaks encapsulation — 
 
 ---
 
-[Encapsulation Interview Questions](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/Oops/interview/Encapsulation%20Interview%20Question.md)
+[Encapsulation Interview Questions](../interview/Encapsulation%20Interview%20Question.md)
 
 ---
 

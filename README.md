@@ -38,23 +38,23 @@ Mock Interview
 
 ## 🟢 Java Fundamentals
 
-- [Java Fundamentals](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/Fundamental/concept/00_Fundamental_Overview.md)
+- [Java Fundamentals](Readme/Fundamental/concept/00_Fundamental_Overview.md)
 
 ---
 
 ## 🟢 Core Java
 
-- [Object-Oriented Programming (OOP)](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/Oops/concept/Oops_content.md)
+- [Object-Oriented Programming (OOP)](Readme/Oops/concept/Oops_content.md)
 
-- [String](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/String/Concept/00_String_Overview.md)
+- [String](Readme/String/Concept/00_String_Overview.md)
 
-- [Exception Handling](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/ExceptionHandling/concept/00_Overview_Exception_Handling.md)
+- [Exception Handling](Readme/ExceptionHandling/concept/00_Overview_Exception_Handling.md)
 
-- [Serialization](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/Serialization/Concept/00_Serialization_Overview.md)
+- [Serialization](Readme/Serialization/Concept/00_Serialization_Overview.md)
 
-- [Collections Framework](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/Collection/01_Collection_Overview.md)
+- [Collections Framework](Readme/Collection/01_Collection_Overview.md)
 
-- [Multithreading](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/Multi-threading/concept/00_Multi_Threading_Overview.md)
+- [Multithreading](Readme/Multi-threading/concept/00_Multi_Threading_Overview.md)
 
 ---
 
@@ -71,7 +71,7 @@ Mock Interview
 
 ## 🟡 Modern Java
 
-- [☕ Java 8 Interview Handbook](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/Java%208/Java%208%20Interview%20Handbook.md)
+- [☕ Java 8 Interview Handbook](Readme/Java%208/Java%208%20Interview%20Handbook.md)
 
 - Java 9+ Features *(Coming Soon)*
 

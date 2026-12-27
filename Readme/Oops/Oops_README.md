@@ -148,7 +148,7 @@ class Circle extends Shape {
 
 ---
 
-[Abstract class code example](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/Oops/Abstract_Class_Code_Example_README.md)
+[Abstract class code example](code/Abstract_Class_Code_Example_README.md)
 
 ---
 
@@ -216,7 +216,7 @@ interface Calculator {
 - **Sealed Interfaces & Pattern Matching**  
   Work seamlessly with **exhaustive switch expressions**, enabling safer and cleaner branching logic.**
 
-[Interface Code Examples](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/Oops/Interface_Code_Example_README.md)
+[Interface Code Examples](code/Interface_Code_Example_README.md)
 
 ---
 
@@ -251,7 +251,7 @@ interface Calculator {
 
 ---
 
-[Abstraction Interview Questions](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/Oops/Abstraction%20Interview%20Question.md)
+[Abstraction Interview Questions](interview/Abstraction%20Interview%20Question.md)
 
 ---
 
@@ -282,7 +282,7 @@ When a class follows the principles of data hiding and abstraction, it is called
 1. **`Private Fields:`** Fields are usually marked `private` to prevent external access.
 2. **Public Method**  **(Getters and Setters)** :  Getters/setters allow safe access or updates to private fields.
 
-[Code Example](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/JavaCore/src/OopsConcept/Encapsulation.java)
+[Code Example](../../JavaCore/src/OopsConcept/Encapsulation.java)
 
 ---
 
@@ -362,7 +362,7 @@ Even though `y` and `z` are private, the inherited `x` breaks encapsulation — 
 
 ---
 
-[Encapsulation Interview Questions](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/Readme/Oops/Encapsulation%20Interview%20Question.md)
+[Encapsulation Interview Questions](interview/Encapsulation%20Interview%20Question.md)
 
 ---
 
@@ -429,7 +429,7 @@ a.bark();     // ❌ not allowed — reference type rules
 Dog d = new Animal();  // ❌ Compile-time error
 ```
 
-[Inheritance Example](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/JavaCore/src/OopsConcept/InheritanceExample.java)
+[Inheritance Example](../../JavaCore/src/OopsConcept/InheritanceExample.java)
 
 ---
 
@@ -630,7 +630,7 @@ class Car {
 
 Without an existing car, the engine cannot exist. The **`Car`** manages the creation and destruction of the **`Engine`**, and the lifecycle of the **`Engine`** is tightly bound to the lifecycle of the **`Car`**. This is a clear example of a strong association through composition.
 
-[👉 Code Example](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/JavaCore/src/OopsConcept/Composition.java)
+[👉 Code Example](../../JavaCore/src/OopsConcept/Composition.java)
 
 ---
 
@@ -691,7 +691,7 @@ class Teacher {
 
 - `Department` can be shared by multiple `Teacher` instances.
 
-[Code Example](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/JavaCore/src/OopsConcept/Aggregation.java)
+[Code Example](../../JavaCore/src/OopsConcept/Aggregation.java)
 
 ---
 
@@ -893,7 +893,7 @@ public class Calculator {
 
 > ✅ This improves **readability**, supports **method specialization**, and avoids the need for creating multiple method names for logically similar behavior
 
-[Code Example](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/JavaCore/src/OopsConcept/OverloadingExample.java)
+[Code Example](../../JavaCore/src/OopsConcept/OverloadingExample.java)
 
 ---
 
@@ -1149,7 +1149,7 @@ However, when using a **parent reference to hold a child object**:
 
 - ❌ You **cannot access private methods** of the parent using the parent reference — because private methods are not visible outside their own class and are **not inherited**.
 
-[Code Example](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/JavaCore/src/OopsConcept/OverridingExample.java)
+[Code Example](../../JavaCore/src/OopsConcept/OverridingExample.java)
 
 ---
 
@@ -1531,11 +1531,11 @@ class Child extends Parent {
 
 ---
 
-[Code Example 1](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/JavaCore/src/OopsConcept/MethodHiding.java)
+[Code Example 1](../../JavaCore/src/OopsConcept/MethodHiding.java)
 
-[Code Example 2](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/JavaCore/src/OopsConcept/Interf.java)
+[Code Example 2](../../JavaCore/src/OopsConcept/Interf.java)
 
-[Code Example 3](https://github.com/Rajeev-singh-git/Java_Interview_Question/blob/main/JavaCore/src/OopsConcept/OverridingVarAgMethod.java) 
+[Code Example 3](../../JavaCore/src/OopsConcept/OverridingVarAgMethod.java) 
 
 ---
 

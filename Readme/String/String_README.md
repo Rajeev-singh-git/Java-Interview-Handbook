@@ -781,4 +781,4 @@ public class MethodChaining
 
 ```
 
-[Example Codes](https://github.com/Rajeev-singh-git/Java_Interview_Question/tree/main/JavaCore/src/String)
+[Example Codes](../../JavaCore/src/String)

@@ -183,6 +183,6 @@ Demonstrating good engineering judgment is often more valuable than knowing ever
 
 ⬅️ **[Previous: Advanced Coding Problems](./Advanced%20Coding%20Problems.md)**
 
-🏠 **[Home: Java 8 Interview Handbook](../../Java%208%20Interview%20Handbook.md)**
+🏠 **[Home: Java 8 Interview Handbook](../Java%208%20Interview%20Handbook.md)**
 
-➡️ **[Next: Java 8 Coding Problems (Comprehensive)](../../🏆%20Java%208%20Master%20Revision/Java%208%20Coding%20Problems.md)**
+➡️ **[Next: Java 8 Coding Problems (Comprehensive)](../%F0%9F%8F%86%20Java%208%20Master%20Revision/Java%208%20Coding%20Problems.md)**
