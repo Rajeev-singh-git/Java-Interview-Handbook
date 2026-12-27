@@ -10,55 +10,39 @@ Designed for **Java Backend Developers** preparing for product-based companies a
 
 ---
 
-# ✨ What Makes This Repository Different?
-
-Unlike traditional Java interview repositories that simply list questions, this handbook follows a structured learning journey:
-
-```text
-Learn Concept
-      ↓
-Build Mental Model
-      ↓
-Real-world Motivation
-      ↓
-Coding Problems
-      ↓
-Interview Questions
-      ↓
-Best Practices
-      ↓
-Master Revision
-      ↓
-Mock Interview
-```
-
----
-
 # 📚 Learning Roadmap
 
-## 🟢 Java Fundamentals
+Follow the topics **in order**. The folder numbers in [`docs/`](docs) match this table.
 
-- [Java Fundamentals](docs/Fundamental/concept/00_Fundamental_Overview.md)
+**Level:** 🟢 Core · 🟡 Intermediate · 🔴 Advanced (a range such as 🟡→🔴 means the topic starts at the first level and ends at the second)
+
+**Status:** ✅ Available · 🚧 In progress · ⏳ Planned
+
+| # | Topic | Level | Status |
+|---|-------|-------|--------|
+| 1 | [Java Fundamentals](docs/01-fundamentals/README.md) | 🟢 Core | ✅ |
+| 2 | [Object-Oriented Programming (OOP)](docs/02-oop/README.md) | 🟢 Core | ✅ |
+| 3 | [String](docs/03-string/README.md) | 🟢 Core | ✅ |
+| 4 | [Exception Handling](docs/04-exception-handling/README.md) | 🟢→🟡 | ✅ |
+| 5 | Generics | 🟡 Intermediate | ⏳ |
+| 6 | [Collections Framework](docs/06-collections/README.md) | 🟡→🔴 | 🚧 |
+| 7 | [☕ Java 8](docs/07-java8/README.md) | 🟡 Intermediate | ✅ |
+| 8 | [Multithreading & Concurrency](docs/08-multithreading/README.md) | 🟡→🔴 | 🚧 |
+| 9 | JVM Internals | 🔴 Advanced | ⏳ |
+| 10 | Java 9–21 Features | 🟡 Intermediate | ⏳ |
+| 11 | [Serialization & I/O](docs/11-serialization-io/README.md) | 🟡 Intermediate | ✅ |
 
 ---
 
-## 🟢 Core Java
+## 🗓️ Planned Topics
 
-- [Object-Oriented Programming (OOP)](docs/Oops/concept/Oops_content.md)
+### 5. Generics
 
-- [String](docs/String/Concept/00_String_Overview.md)
+- Generic classes and methods, bounded types
+- Wildcards and PECS
+- Type erasure
 
-- [Exception Handling](docs/ExceptionHandling/concept/00_Overview_Exception_Handling.md)
-
-- [Serialization](docs/Serialization/Concept/00_Serialization_Overview.md)
-
-- [Collections Framework](docs/Collection/01_Collection_Overview.md)
-
-- [Multithreading](docs/Multi-threading/concept/00_Multi_Threading_Overview.md)
-
----
-
-## 🔴 JVM Internals *(Coming Soon)*
+### 9. JVM Internals
 
 - JVM Architecture
 - Class Loading Mechanism
@@ -67,27 +51,19 @@ Mock Interview
 - JIT Compiler
 - JVM Performance & Tuning
 
----
+### 10. Java 9–21 Features
 
-## 🟡 Modern Java
-
-- [☕ Java 8 Interview Handbook](docs/Java%208/Java%208%20Interview%20Handbook.md)
-
-- Java 9+ Features *(Coming Soon)*
-
-- Java 11 Features *(Coming Soon)*
-
-- Java 17 Features *(Coming Soon)*
+- Java 9+ Features
+- Java 11 Features
+- Java 17 Features
 
 ---
 
 # 🎯 Who Is This Repository For?
 
-- Java Backend Developers
-- Students preparing for placements
+- Java Backend Developers preparing for **SDE-2 / SDE-3** interviews
 - Software Engineers switching jobs
-- SDE-1 / SDE-2 / SDE-3 Interview Preparation
-- Developers who want to strengthen Java fundamentals
+- Developers who want to strengthen Java fundamentals *(topics 1–4 are the entry point)*
 
 ---
 
@@ -103,6 +79,8 @@ This repository emphasizes:
 - Production best practices
 - Quality over quantity
 - Progressive learning from Beginner to Advanced
+
+Each topic goes from concepts to interview questions to revision. **Java 8 is the complete reference topic**; the others are being brought to the same level, as the **Status** column in the roadmap above shows.
 
 ---
 
