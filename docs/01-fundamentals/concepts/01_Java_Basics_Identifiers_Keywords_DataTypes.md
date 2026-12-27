@@ -28,7 +28,9 @@ class Test {
 }
 ```
 
-This example contains 5 identifiers: `Test`, `main`, `args`, `int`, and `x`.
+This example contains 5 identifiers: `Test`, `main`, `String`, `args`, and `x`.
+
+> `class`, `public`, `static`, `void` and `int` are **keywords**, not identifiers. `String` is a predefined class name, but it is still an identifier.
 
 ---
 
@@ -36,16 +38,18 @@ This example contains 5 identifiers: `Test`, `main`, `args`, `int`, and `x`.
 
 ### 1. Allowed Characters:
 
-- Letters: `a–z`, `A–Z`
+- Letters: `a–z`, `A–Z` (and any other Unicode letter, e.g. `π`)
 - Digits: `0–9`
-- Special characters: `_` (underscore), `$` (dollar sign)
+- Special characters: `_` (underscore), `$` (dollar sign), and other currency symbols
 
-> ❌ Any other character results in a compile-time error
+> ❌ Any other character (such as `#`, `-`, `@` or a space) results in a compile-time error
+>
+> ✅ `int π = 3;` and `int 变量 = 4;` are valid, because Java identifiers may use any Unicode letter or digit.
 >
 
 ```java
 int total_number = 10;   // ✅ Valid
-int Total# = 20;         // ❌ Invalid (contains '#'
+int Total# = 20;         // ❌ Invalid (contains '#')
 ```
 
 ---
@@ -144,6 +148,8 @@ Reserved Words (53)
 │   └── Unused Keywords (2) → `goto`, `const`
 └── Reserved Literals (3) → `true`, `false`, `null`
 ```
+
+> 📝 **Java version note:** the count of 53 is the classic (Java 8) count. Since then `_` became a keyword (Java 9), and *contextual* keywords such as `var`, `yield`, `record`, `sealed`, `permits` and `non-sealed` only act as keywords in specific positions. `strictfp` is redundant since Java 17 (all floating-point arithmetic is strict).
 
 ---
 
@@ -281,8 +287,10 @@ Every variable and expression in Java has a type, and all assignments are strict
 
 No. Java is **not** a pure object-oriented programming language because:
 
-- It lacks some OOP features like **multiple inheritance** and **operator overloading**.
-- It supports **primitive data types**, which are not objects.
+- It supports **primitive data types** (`int`, `char`, `boolean`, …), which are not objects.
+- It has `static` members, which belong to a class rather than to an object.
+
+> The absence of multiple inheritance (of classes) or operator overloading is a design choice. It is not what makes a language "impure".
 
 ---
 
@@ -303,7 +311,7 @@ Java provides 8 primitive data types, grouped into:
 ### `byte`
 
 - **Size**: 1 byte (8 bits)
-- **Range**: -128 to 127 (`2⁷` to `2⁷-1`)
+- **Range**: -128 to 127 (`-2⁷` to `2⁷-1`)
 - **Use Case**: Efficient for file and network stream handling
 - **Notes**:
   - Most significant bit is the **sign bit** (`0 = +ve`, `1 = -ve`)
@@ -322,7 +330,7 @@ byte b5 = "ashok";     // Compile-time error: incompatible types
 ### `short`
 
 - **Size**: 2 bytes
-- **Range**: -32,768 to 32,767 (`2¹⁵` to `2¹⁵-1`)
+- **Range**: -32,768 to 32,767 (`-2¹⁵` to `2¹⁵-1`)
 - **Use Case**: Historically for 16-bit processors like Intel 8086 (now outdated)
 
 ```java
@@ -336,7 +344,7 @@ short s3 = true;       // Compile-time error
 ### `int`
 
 - **Size**: 4 bytes
-- **Range**: -2,147,483,648 to 2,147,483,647 (`2³¹` to `2³¹-1`)
+- **Range**: -2,147,483,648 to 2,147,483,647 (`-2³¹` to `2³¹-1`)
 - **Use Case**: Most commonly used integral type
 
 ```java
@@ -350,12 +358,12 @@ int i3 = true;         // Compile-time error
 ### `long`
 
 - **Size**: 8 bytes
-- **Range**: `2⁶³` to `2⁶³-1`
+- **Range**: `-2⁶³` to `2⁶³-1`
 - **Use Case**: Useful when `int` is not sufficient, e.g., file sizes
 
 ```java
 File f = new File("data.txt");
-long size = f.length();  // `length()` returns long, no of character in file
+long size = f.length();  // file size in **bytes** (not characters), returned as a long
 ```
 
 ---
@@ -364,8 +372,8 @@ long size = f.length();  // `length()` returns long, no of character in file
 
 | Data Type | Size | Precision | Range | Use Case |
 | --- | --- | --- | --- | --- |
-| `float` | 4 bytes | 5–6 decimal places | ±3.4e38 | When moderate precision is enough |
-| `double` | 8 bytes | 14–15 decimal places | ±1.7e308 | For high-precision calculations |
+| `float` | 4 bytes | ~6–7 significant digits | ±3.4e38 | When moderate precision is enough |
+| `double` | 8 bytes | ~15–16 significant digits | ±1.7e308 | For high-precision calculations |
 - `float` uses **single precision**
 - `double` uses **double precision**
 
@@ -525,12 +533,13 @@ double d = 123.456D; // ✅ valid
 
 ### Format Restrictions
 
-> Floating point literals can only be specified in decimal form (not octal or hex).
+> Floating point literals are normally written in **decimal** form (a leading `0` does *not* make them octal). Java also has *hexadecimal floating-point literals* such as `0x1.8p1` (= 3.0); they need a binary exponent `p` and are rarely used.
 >
 
 ```java
 double d = 0123.456;   // ✅ valid (treated as decimal)
-double d = 0x123.456;  // ❌ Compile Error
+double d = 0x123.456;  // ❌ Compile Error: malformed (a hex float needs a `p` exponent)
+double d = 0x1.8p1;    // ✅ valid hex float literal (= 3.0)
 ```
 
 ### Validity Check

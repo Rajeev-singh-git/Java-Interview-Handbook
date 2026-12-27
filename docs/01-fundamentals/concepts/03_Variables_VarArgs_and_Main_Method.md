@@ -19,7 +19,7 @@
 7. [Command Line Arguments](#-command-line-arguments-in-java)
 8. [Java Coding Standards](#-java-coding-standards)
 9. [Java Bean Naming Conventions](#-java-bean-naming-conventions)
-10. [JVM Memory Model](#-jvm-memory-areas)
+10. [JVM Memory Model](#-jvm-memory-areas-overview)
     
   
 ---
@@ -117,9 +117,9 @@ class Test {
 - Such variables should be declared at the **class level using the `static` modifier**.
 - For **instance variables**, each object gets its **own separate copy**.
 - For **static variables**, there is **only one copy shared across all objects** of the class.
-- Static variables are **created when the class is loaded** and **destroyed when the class is unloaded**.
+- Static variables get their **default value** when the class is prepared and their **initial value** when the class is **initialized** (first use of the class). They live as long as the class does (until its class loader is garbage collected).
 - Their scope is tied to the **lifetime of the `.class` file in memory**.
-- Static variables are stored in the **method area** of JVM memory.
+- Static variables belong to the class, not to an object. In HotSpot their values are stored in the `java.lang.Class` object on the **heap** (older notes say "method area"; the class *metadata* lives in Metaspace).
 - They must be declared **inside the class but outside any method, constructor, or block**.
 - Static variables can be accessed **directly from both instance methods and static methods**.
 - They can be accessed either by **class name (recommended)** or by **object reference**.
@@ -183,9 +183,9 @@ When you run `java Test`, here’s what happens:
 1. Start JVM
 2. JVM creates and starts main thread
 3. Main thread locates `Test.class`
-4. Class is loaded → **Static variables are created**
+4. Class is loaded, linked and initialized → **Static variables get their values**
 5. `main()` is executed
-6. Class is unloaded → **Static variables destroyed**
+6. `main()` finishes → static variables live until the JVM exits (a class is only unloaded when its class loader is collected)
 7. Main thread terminates
 8. JVM shuts down
 
@@ -195,7 +195,7 @@ When you run `java Test`, here’s what happens:
 
 - Local variables are declared **inside methods, blocks, or constructors** to meet temporary needs.
 - They are also known as **automatic variables**, **temporary variables**, or **stack variables**.
-- Local variables are stored in the **stack memory**.
+- Local variables are stored in the **stack memory** (a primitive's value lives on the stack; for a reference variable only the *reference* is on the stack, while the object it points to is on the heap).
 - They are **created when the block or method execution starts** and **destroyed once the execution completes**.
 - Therefore, the **scope of a local variable is limited to the block or method** where it is declared.
 
@@ -280,13 +280,13 @@ class Test {
 
 | Feature | Instance Variable | Static Variable | Local Variable |
 | --- | --- | --- | --- |
-| Memory Location | Heap | Method Area | Stack |
+| Memory Location | Heap (inside the object) | `Class` object (heap) | Stack frame |
 | Default Value by JVM | ✅ Yes | ✅ Yes | ❌ No (must init) |
 | Lifetime | Object lifespan | Class lifespan | Block lifespan |
-| Number of Copies | Per object | One per class | One per thread |
+| Number of Copies | Per object | One per class | One per method call |
 | Accessible in static? | ❌ No (directly) | ✅ Yes | ❌ Only inside block |
 | Modifiers Allowed | All (public, etc) | All | Only `final` |
-| Thread-Safety | ❌ Not safe | ❌ Not safe | ✅ Thread-safe |
+| Thread-Safety | ❌ Not safe if the object is shared | ❌ Not safe | ✅ Safe for primitives; a local *reference* to a shared object is **not** safe |
 
 # **Uninitialized Arrays**
 
@@ -654,6 +654,8 @@ Exception in thread "main" java.lang.NoSuchMethodError: main
 public static void main(String[] args)
 ```
 
+> 📝 This is the classic rule. Recent JDKs relax it (instance `main`, no `String[]` parameter, unnamed classes); see the *modern basics* section in chapter 04.
+
 ### Explanation:
 
 - `public` – accessible from anywhere by the JVM
@@ -1000,7 +1002,7 @@ class Test {
 **Output:**
 
 ```java
-ArrayIndexOutOfBoundsException: 3
+ArrayIndexOutOfBoundsException: Index 3 out of bounds for length 3
 ```
 
 ✅ **Fix:**
@@ -1187,14 +1189,17 @@ public boolean isActive() { ... }
 
 ---
 
-## 🧠 JVM Memory Areas
+## 🧠 JVM Memory Areas (overview)
 
-1. **Method Area**
-  - Stores class-level data including static variables.
-2. **Heap**
-  - Stores objects and instance variables.
-3. **Stack**
-  - Each thread has a runtime stack. Method calls and local variables stored here.
-  - Each entry is called a **Stack Frame** or **Activation Record**.
-4. **PC Registers**
-  - Stores address of the next instruction to be executed by the thread.
+1. **Heap** *(shared by all threads)*
+  - Stores objects and instance variables (and the `Class` objects that hold static field values).
+2. **Metaspace / Method Area** *(shared)*
+  - Class **metadata**: field and method info, the runtime constant pool, method bytecode. (Called *PermGen* before Java 8.)
+3. **Stack** *(one per thread)*
+  - Method calls and local variables. Each entry is a **Stack Frame** (or *Activation Record*).
+4. **PC Register** *(one per thread)*
+  - Address of the next instruction to be executed.
+5. **Native Method Stack** *(one per thread)*
+  - Used by native (non-Java) methods.
+
+> The full picture (code cache, direct memory, GC and tuning) belongs to the planned JVM section.

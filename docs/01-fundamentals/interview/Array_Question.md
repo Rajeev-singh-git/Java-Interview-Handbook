@@ -4,15 +4,12 @@
 
 1. [What happens internally when you initialize a[0] = new int[3];? Is there a default value for its elements? If yes, what is it?](#-q-1--what-happens-internally-when-you-initialize-a0--new-int3-is-there-a-default-value-for-its-elements-if-yes-what-is-it)
 2. [When we declare a 2D array like int[][] a = new int[2][];, what is the default value of a[0], and why?](#-q-2--when-we-declare-a-2d-array-like-int-a--new-int2-what-is-the-default-value-of-a0-and-why)
-3. [What happens internally when you initialize a[0] = new int[3];? Is there a default value for its elements?](#-q3-what-happens-internally-when-you-initialize-a0--new-int3-is-there-a-default-value-for-its-elements)
-4. [Before initializing a[0], what is its default value and why?](#-q4-before-initializing-a0-what-is-its-default-value-and-why)
-5. [Why does System.out.println(a[0][0]) throw a NullPointerException before initializing a[0]?](#-q5-why-does-systemoutprintlna00-throw-a-nullpointerexception-before-initializing-a0)
-6. [If a[0] is of type int[], and int has a default of 0, then why isn’t a[0] also 0 by default?](#-q6-if-a0-is-of-type-int-and-int-has-a-default-of-0-then-why-isnt-a0-also-0-by-default)
-7. [Can we initialize different rows of a 2D array with different sizes in Java?](#-q7-can-we-initialize-different-rows-of-a-2d-array-with-different-sizes-in-java)
-8. [What's the difference between int[][] a = new int[2][3]; and int[][] a = new int[2][];?
-](#-q8-whats-the-difference-between-int-a--new-int23-and-int-a--new-int2)
-9. [ What does System.out.println(a) print after int[][] a = new int[2][];?](#-q9-what-does-systemoutprintlna-print-after-int-a--new-int2)
-10. [Why isn’t the output something like ClassName@hashcode?](#-q10-why-isnt-the-output-something-like-classnamehashcode)
+3. [Why does System.out.println(a[0][0]) throw a NullPointerException before initializing a[0]?](#-q3-why-does-systemoutprintlna00-throw-a-nullpointerexception-before-initializing-a0)
+4. [If a[0] is of type int[], and int has a default of 0, then why isn’t a[0] also 0 by default?](#-q4-if-a0-is-of-type-int-and-int-has-a-default-of-0-then-why-isnt-a0-also-0-by-default)
+5. [Can we initialize different rows of a 2D array with different sizes in Java?](#-q5-can-we-initialize-different-rows-of-a-2d-array-with-different-sizes-in-java)
+6. [What's the difference between int[][] a = new int[2][3]; and int[][] a = new int[2][];?](#-q6-whats-the-difference-between-int-a--new-int23-and-int-a--new-int2)
+7. [What does System.out.println(a) print after int[][] a = new int[2][];?](#-q7-what-does-systemoutprintlna-print-after-int-a--new-int2)
+8. [Why does printing an array show [I@3e25a5 instead of something readable?](#-q8-why-does-printing-an-array-show-i3e25a5-instead-of-something-readable)
 
       - [Set 2](#set-2)
 
@@ -103,31 +100,7 @@ So yes — even if the inner arrays are of type `int[]` (which defaults to `0`),
 
 ---
 
-### 💬 **Q3: What happens internally when you initialize `a[0] = new int[3];`? Is there a default value for its elements?**
-
-✅ **Answer:**
-
-- Memory is allocated in the heap for a new `int[3]`.
-- The reference `a[0]` now points to this memory block.
-- Since it's a primitive `int` array, all 3 elements are initialized to default value `0`.
-
-```java
-System.out.println(Arrays.toString(a[0])); // Output: [0, 0, 0]
-```
-
----
-
-### 💬 **Q4: Before initializing `a[0]`, what is its default value and why?**
-
-✅ **Answer:**
-
-`a[0]` is `null`.
-
-`int[][]` is an array of references to `int[]`, and in Java, **object references default to `null`** unless explicitly initialized.
-
----
-
-### 💬 **Q5: Why does `System.out.println(a[0][0])` throw a `NullPointerException` before initializing `a[0]`?**
+### 💬 **Q3: Why does `System.out.println(a[0][0])` throw a `NullPointerException` before initializing `a[0]`?**
 
 ✅ **Answer:**
 
@@ -137,7 +110,7 @@ Trying to access an index inside a `null` reference causes a `NullPointerExcepti
 
 ---
 
-### 💬 **Q6: If `a[0]` is of type `int[]`, and `int` has a default of 0, then why isn’t `a[0]` also 0 by default?**
+### 💬 **Q4: If `a[0]` is of type `int[]`, and `int` has a default of 0, then why isn’t `a[0]` also 0 by default?**
 
 ✅ **Answer:**
 
@@ -145,7 +118,7 @@ Because `a[0]` is not an `int`, it’s a **reference to an `int[]`**, and **refe
 
 ---
 
-### 💬 **Q7: Can we initialize different rows of a 2D array with different sizes in Java?**
+### 💬 **Q5: Can we initialize different rows of a 2D array with different sizes in Java?**
 
 ✅ **Answer:**
 
@@ -161,7 +134,7 @@ Each row can be a different size, improving memory efficiency.
 
 ---
 
-### 💬 **Q8: What's the difference between `int[][] a = new int[2][3];` and `int[][] a = new int[2][];`?**
+### 💬 **Q6: What's the difference between `int[][] a = new int[2][3];` and `int[][] a = new int[2][];`?**
 
 | Declaration | Behavior |
 | --- | --- |
@@ -170,7 +143,7 @@ Each row can be a different size, improving memory efficiency.
 
 ---
 
-### 💬 **Q9: What does `System.out.println(a)` print after `int[][] a = new int[2][];`?**
+### 💬 **Q7: What does `System.out.println(a)` print after `int[][] a = new int[2][];`?**
 
 ✅ **Answer:**
 
@@ -188,17 +161,19 @@ Explanation:
 
 ---
 
-### 💬 **Q10: Why isn’t the output something like `ClassName@hashcode`?**
+### 💬 **Q8: Why does printing an array show `[I@3e25a5` instead of something readable?**
 
 ✅ **Answer:**
 
-Arrays in Java use internal type notation:
+It **is** the `ClassName@hashcode` format. Arrays do not override `toString()`, so they use `Object.toString()`, which returns `getClass().getName() + "@" + Integer.toHexString(hashCode())`.
 
-- `[I` = 1D `int[]`
-- `[[I` = 2D `int[][]`
+The only unusual part is the **class name** the JVM gives to array classes:
+
+- `[I` = `int[]`
+- `[[I` = `int[][]`
 - `[Ljava.lang.String;` = `String[]`
 
-Since they’re **not custom classes**, the internal name is printed instead of a `ClassName`.
+To print the contents, use `Arrays.toString(a)` (1D) or `Arrays.deepToString(a)` (nested).
 
 ---
 
